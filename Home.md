@@ -1,4 +1,4 @@
-# Zápisnica tímu 27.9
+# 1. Zápisnica tímu 27.9
 čas: 16:15 <br>
 prítomní: všetci
 
