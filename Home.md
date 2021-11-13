@@ -1,1 +1,1 @@
-Welcome to the pomocky-a-skolenia wiki!
+Vitajte vo Wiki projektu Pomôcky a školenia!
